@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141619">
+  <meta name="description" content="Герои, лавка, сувениры и ситуативные сборки для Балагана безумия в Dota 2.">
+  <title>Балаган безумия — справочник Dota 2</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="catalog.js"></script>
+  <script defer src="souvenirs-ru.js"></script>
+  <script defer src="items-ru.js"></script>
+  <script defer src="run-builds.js"></script>
+  <script defer src="recommendations.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main class="shell">
+    <div class="side-brand">
+      <div class="side-brand-mark">
+        <img src="assets/dota-logo.png" alt="Dota 2" width="80" height="80">
+        <span>dota2diryaviye</span>
+      </div>
+    </div>
+    <div class="workbench" id="roster">
+      <aside class="roster panel" aria-labelledby="roster-title">
+        <div class="panel-heading">
+          <div class="section-tabs" role="group" aria-label="Раздел сайта">
+            <h1 id="roster-title"><button type="button" data-page="heroes" aria-pressed="true">Герои</button></h1>
+            <button type="button" data-page="teams" aria-pressed="false">Команды 3+</button>
+          </div>
+          <span class="panel-meta" id="hero-count">31</span>
+        </div>
+        <div class="roster-inner">
+          <div class="roster-stat"><span class="status-dot"></span> Все сложности <button type="button" class="quiet-button" data-method aria-label="Как считается рейтинг">?</button></div>
+          <label class="search">
+            <span class="search-icon" aria-hidden="true"></span>
+            <input id="hero-search" type="search" placeholder="Поиск героя" aria-label="Поиск героя" autocomplete="off">
+            <kbd aria-hidden="true">/</kbd>
+          </label>
+          <div id="hero-list"></div>
+        </div>
+      </aside>
+
+      <article class="hero-detail" id="hero-detail" aria-label="Выбранный герой">
+        <noscript><p class="panel empty">Включи JavaScript, чтобы выбрать героя и открыть сборки.</p></noscript>
+      </article>
+    </div>
+  </main>
+
+  <dialog id="dialog" class="dialog" aria-labelledby="dialog-title">
+    <button type="button" class="dialog-close" data-close aria-label="Закрыть">×</button>
+    <div id="dialog-content"></div>
+  </dialog>
+</body>
+</html>
